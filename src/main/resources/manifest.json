@@ -1,0 +1,22 @@
+{
+    "Group": "PlayerPoop",
+    "Name": "PlayerPoop",
+    "Version": "1.0.0",
+    "Description": "Players poop during the day at random times - a natural way to get fertilizer!",
+    "Authors": [
+        {
+            "Name": "ShaneeexD"
+        }
+    ],
+    "Website": "https://github.com/ShaneeexD",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "org.playerpoop.plugin.PlayerPoopPlugin",
+    "IncludesAssetPack": true
+}
